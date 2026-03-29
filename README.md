@@ -1,16 +1,40 @@
-# React + Vite
+# California College Athletics Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A recruitment tracking dashboard for California college baseball and basketball programs — built for **Malik Vaden** (Wooster HS, Reno NV, Class of 2026).
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **147 California schools** — D1, D2, D3, NAIA, and Community Colleges, all with active men's baseball and basketball programs
+- **Recruitment tracker** — track application status, coach contact, financial aid, and notes per school, synced across devices via Supabase
+- **Coach email templates** — one-click mailto links pre-filled with basketball and baseball recruitment emails
+- **Multiple views** — card grid, sortable table, interactive Leaflet map, and side-by-side comparison (up to 4 schools)
+- **Filters** — by division, conference, distance from Lakewood CA, tuition range, program rating, and acceptance rate
+- **Acceptance rate badges** — color-coded Elite / Selective / Moderate / Accessible from College Scorecard API data
+- **Athlete profile sidebar** — live stats pulled from MaxPreps (basketball + baseball)
+- **CSV export** — download your full tracker state
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 18 + Vite
+- Supabase (Postgres + Realtime) for cross-device sync
+- Leaflet / react-leaflet for the map view
+- Google Fonts (Inter)
+- No UI framework — custom CSS design system with dark athletic theme
 
-## Expanding the ESLint configuration
+## Data Sources
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- School data: manually curated + CSV import
+- Tuition / acceptance rates: US Dept of Education College Scorecard API
+- Coach contacts: direct research
+- Athlete stats: MaxPreps
+
+## Local Development
+
+```bash
+npm install
+npm run dev
+```
+
+## Supabase Setup
+
+Run [supabase-setup.sql](./supabase-setup.sql) once in your Supabase SQL Editor to create the tracker table and enable Realtime.
