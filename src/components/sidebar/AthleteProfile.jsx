@@ -27,14 +27,14 @@ export default function AthleteProfile() {
         <div className="athlete-sport-block">
           <div className="athlete-sport-label">⚾ Baseball — CF</div>
           <div className="athlete-stat-grid">
-            {[['.303','AVG'],['.369','OBP'],['.718','OPS'],['35','RBI']].map(([v,l]) => (
+            {[['.316','AVG'],['.386','OBP'],['.746','OPS'],['38','RBI']].map(([v,l]) => (
               <div className="athlete-stat" key={l}>
                 <span className="astat-val">{v}</span>
                 <span className="astat-lbl">{l}</span>
               </div>
             ))}
           </div>
-          <div className="athlete-stat-sub">81 GP · 66 H · .354 soph · .338 junior</div>
+          <div className="athlete-stat-sub">84 GP · 71 H · .354 soph · .338 junior · .298 senior</div>
         </div>
       </div>
 

@@ -21,7 +21,7 @@ Class of 2026 | Wooster High School
 [Email Address]`;
 };
 
-const BASEBALL_SUBJECT = "Recruitment Inquiry: Malik Vaden | Class of 2026 | CF | .306 Career Varsity AVG";
+const BASEBALL_SUBJECT = "Recruitment Inquiry: Malik Vaden | Class of 2026 | CF | .316 Career Varsity AVG";
 
 const baseballBody = (coachLastName) => {
   const salutation = coachLastName ? `Dear Coach ${coachLastName},` : 'Dear Coach,';
@@ -29,7 +29,7 @@ const baseballBody = (coachLastName) => {
 
 My name is Malik Vaden, and I am a Senior Center Fielder at Wooster High School in Reno, Nevada. I am reaching out to share my career performance data and express my strong interest in joining your baseball program.
 
-I have been a consistent contributor to the Wooster Varsity lineup since my freshman year. Over 78 varsity games, I have maintained a .306 career batting average with 63 hits and 31 RBIs. My most recent full seasons include a .354 AVG as a sophomore and a .338 AVG as a junior. I am a reliable outfielder with the plate discipline to maintain a high on-base percentage.
+I have been a consistent contributor to the Wooster Varsity lineup since my freshman year. Over 84 varsity games, I have maintained a .316 career batting average with 71 hits and 38 RBIs. My most recent full seasons include a .354 AVG as a sophomore and a .338 AVG as a junior. I am a reliable outfielder with the plate discipline to maintain a high on-base percentage.
 
 I am looking for a program where I can continue to develop my skills and help the team compete at a high level. My full career stats and season logs are available here:
 https://www.maxpreps.com/nv/reno/wooster-colts/athletes/malik-vaden/baseball/stats/?careerid=9nfc63bvo76aa
